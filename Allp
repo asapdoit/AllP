@@ -1,0 +1,23 @@
+1a. Create a responsive web page which shows the ecommerce/college/exam admin dashboard with sidebar and statistics in cards using HTML, CSS and Bootstrap.
+
+1b. Write a JavaScript Program to get the user registration data and push to array/local storage with AJAX POST method and data list in new page.
+
+2a. Create version control account on GitHub and using Git commands to create repository and push your code to GitHub.
+
+2b. Create Docker Container Environment (NVIDEIA Docker or any other).
+
+2c. Create an Angular application which will do following actions: Register User, Login User, Show User Data on Profile Component.
+
+3a. Create a Node.JS Application which serves a static website.
+
+3b. Create four API using Node.JS, ExpressJS and MongoDB for CURD Operations on assignment 2.C.
+
+4a. Create a simple Mobile Website using jQuery Mobile.
+4b. Deploy/Host Your web application on AWS VPC or AWS Elastic Beanstalk. Mini Project
+Develop a web application using full stack development technologies in any of the following domains:
+1. Social Media
+2. ecommerce
+3. Restaurant
+4. Medical
+5. Finance
+6. Education
